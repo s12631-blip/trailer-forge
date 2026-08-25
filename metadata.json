@@ -1,0 +1,6 @@
+{
+  "name": "TrailerForge AI",
+  "description": "Hollywood-grade AI movie trailer generator turning simple movie ideas into complete cinematic concepts with scene sequences, dramatic voiceover scripts, audio/SFX cues, and interactive trailer playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
